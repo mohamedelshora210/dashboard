@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/activities.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title>
+</head>
+<body>
+
+    <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+        <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100">
+
+    <section id="activities" class=" m-4 py-5 px-4" >
+            <h4>قائمة الأنشطة</h4>
+        <table class="w-100 mt-5 ">
+            <thead >
+                <tr class="bg-light ">
+                    <th>رقم النشاط</th>
+                    <th>عنوان النشاط</th>
+                    <th>النادي</th>
+                    <th>تاريخ البداية</th>
+                    <th>وقت البداية</th>
+                    <th>وقت النهاية</th>
+                    <th>تاريخ النهاية</th>
+                    <th>المكان</th>
+                    <th>الحالة</th>
+                    <th>المشرف المنشئ</th>
+                    <th>الإجراءات</th>
+                </tr>
+            </thead>
+        <tbody id="tBody">
+            <tr>
+                <th>1</th>
+                <td>بطولة كرة القدم السنوية</td>
+                <td>النادي الرياضي</td>
+                <td>20-9-2025</td>
+                <td>09:00 ص</td>
+                <td>03:00 م</td>
+                <td>26-9-2025</td>
+                <td>الملعب الرئيسي</td>
+                <td ><span class="badge bg-success p-2">مكتمل</span></td>
+                 <td>د. أحمد محمود</td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationActivities"> المعلومات </button></td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <td>بطولة كرة القدم السنوية</td>
+                <td>النادي الرياضي</td>
+                <td>20-9-2025</td>
+                <td>09:00 ص</td>
+                <td>03:00 م</td>
+                <td>26-9-2025</td>
+                <td>الملعب الرئيسي</td>
+                <td ><span class="badge bg-warning p-2">قيد التنفيذ</span></td>
+                 <td>د. أحمد محمود</td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationActivities"> المعلومات </button></td>
+            </tr>
+            <tr>
+                <th>3</th>
+                <td>بطولة كرة القدم السنوية</td>
+                <td>النادي الرياضي</td>
+                <td>20-9-2025</td>
+                <td>09:00 ص</td>
+                <td>03:00 م</td>
+                <td>26-9-2025</td>
+                <td>الملعب الرئيسي</td>
+                <td ><span class="badge bg-danger p-2">ملغي</span></td>
+                 <td>د. أحمد محمود</td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationActivities"> المعلومات </button></td>
+            </tr>
+            <tr>
+                <th>4</th>
+                <td>بطولة كرة القدم السنوية</td>
+                <td>النادي الرياضي</td>
+                <td>20-9-2025</td>
+                <td>09:00 ص</td>
+                <td>03:00 م</td>
+                <td>26-9-2025</td>
+                <td>الملعب الرئيسي</td>
+                <td ><span class="badge bg-success p-2">مكتمل</span></td>
+                 <td>د. أحمد محمود</td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationActivities"> المعلومات </button></td>
+            </tr>
+        </tbody>
+    </table><!--table-->
+
+    <!-- Modal -->
+        <div class="modal fade modal-lg" id="informationActivities" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header align-items-center justify-content-between border-0">
+                <h1 class="modal-title fs-4 " id="exampleModalLabel">تفاصيل النشاط</h1>
+                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="activitiesInfo">
+                    <h4 class="fw-bold mb-3">المعلومات الأساسية <i class="fa-solid fa-pen-to-square"></i></h4>
+                    <p><span class="fw-bolder">رقم النشاط: </span> 2</p>
+                    <p><span class="fw-bolder">عنوان النشاط: </span> ورشة البرمجة المتقدمة</p>
+                    <p><span class="fw-bolder">النادي المنظم: </span>نادي التكنولوجيا </p>
+                    <p><span class="fw-bolder">المشرف المنشئ: </span>د. أحمد محمود</p>
+                    <p><span class="fw-bolder">تاريخ الإنشاء: </span>2025-09-20</p>
+                </div><!--activitiesInfo1-->
+
+                <div class="activitiesInfo">
+                    <h4 class="fw-bold mb-3"> وصف النشاط <i class="fa-solid fa-book"></i></h4>
+                    <p>ورشة عمل متقدمة في البرمجة تستهدف تطوير مهارات الطلاب في لغات البرمجة الحديثة مثل Python و JavaScript. ستتضمن الورشة جلسات تفاعلية، مشاريع عملية، وتمارين برمجية تطبيقية. سيحصل المشاركون على شهادات حضور معتمدة.</p>
+
+                </div><!--activitiesInfo2-->
+
+                <div class="activitiesInfo">
+                    <h4 class="fw-bold mb-3">التوقيت والمكان <i class="fa-solid fa-calendar-days"></i></h4>
+                    <p><span class="fw-bolder">تاريخ البداية: </span>  2025-09-15</p>
+                    <p><span class="fw-bolder">وقت البداية: </span>10:00 ص</p>
+                    <p><span class="fw-bolder">وقت النهاية: </span> 03:00 م</p>
+                    <p><span class="fw-bolder">تاريخ النهاية: </span>2025-09-25</p>
+                    <p><span class="fw-bolder">مكان النشاط: </span>قاعة المؤتمرات A - الطابق الثالث</p>
+                </div><!--activitiesInfo3-->
+
+                <div class="activitiesInfo">
+                    <h4 class="fw-bold mb-3">  حالة النشاط <i class="fa-solid fa-bolt"></i></h4>
+                    <p><span class="fw-bolder">الحالة الحالية: </span><span class="badge p-2 bg-success text-white">مكتمل</span></p>
+                </div><!--activitiesInfo4-->
+
+                 <div class="activitiesInfo">
+                    <h4 class="fw-bold mb-4"> صور النشاط <i class="fa-solid fa-camera"></i></h4>
+                    <div class="d-flex align-items-center">
+                        <img src="images/sports.jpg" class="me-3" width="150px" height="150px" alt="">
+                        <img src="images/sc.jpg" class="me-3" width="150px" height="150px" alt="">
+
+                         <div class="image-upload text-center bg-white me-3 ">
+                        <!-- صورة افتراضية -->
+                        <label for="clubImage">
+                            <i class="fas fa-plus"></i>
+                        </label>
+                        <input type="file" id="clubImage" name="image" accept="image/*" style="display:none;">
+                        <p class="mt-2">اضافه صورة</p>
+                        </div>
+                    </div>
+                </div><!--activitiesInfo5-->
+
+            </div>
+            <div class="modal-footer flex-row-reverse">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+            </div>
+            </div>
+        </div>
+        </div>
+        <!--end Modal-->
+    </section>
+    </main>
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/activities.js"></script>
+</body>
+</html>

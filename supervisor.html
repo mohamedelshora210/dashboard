@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/supervisor.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title>
+</head>
+<body>
+ <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+        
+    <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+
+    
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100">
+
+        <section id="header" class="py-5 m-4 px-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="content ">
+                        <h1>إدارة مشرفي الأندية <i class="fas fa-users-gear"></i></h1>
+                        </div><!--content-->
+                    </div>
+                </div>
+            </div>
+        </section><!--header-->
+        <section id="content" class=" m-4 py-5 px-4">
+            <div class="container">
+                <div class="content-header d-flex align-items-center justify-content-between">
+                    <h4>قائمة المشرفين</h4>
+
+                    <!--model-->
+                    <!-- Button trigger modal -->
+                        <button type="button" class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#createModel">
+                          إضافة مشرف جديد <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <!-- Modal -->
+                        <div class="modal fade modal-lg" id="createModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                            <div class="modal-header align-items-center justify-content-between border-0">
+                                <h1 class="modal-title fs-4 " id="exampleModalLabel"> إضافة مشرف جديد</h1>
+                                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="fNameInput" placeholder="محمد احمد " name="fName">
+                                        <label for="fNameInput" class="w-100">الاسم الكامل </label>
+                                    </div><!-- fNameInput-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="email" class="form-control" id="emailInput" placeholder="email@example.com  " name="email">
+                                        <label for="emailInput" class="w-100">البريد الإلكتروني</label>
+                                    </div><!-- emailInput-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="userNameInput" placeholder="mohamed" name="userName">
+                                        <label for="userNameInput" class="w-100"> اسم المستخدم</label>
+                                        
+                                    </div><!-- userName-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="password" class="form-control" id="passwordInput" placeholder="123456" name="password">
+                                        <label for="passwordInput" class="w-100"> كلمة المرور </label>
+                                        <i id="showPass" class="fas fa-eye "></i>
+                                    </div><!-- password-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="tel" class="form-control" id="phone" placeholder="01125555" name="phone">
+                                        <label for="phone" class="w-100">رقم الهاتف</label>
+                                    </div><!--input phone-->
+                                    
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="departement" placeholder=" علوم حاسب " name="departement">
+                                        <label for="departement" class="w-100">القسم الأكاديمي</label>
+                                    </div><!--input departement-->
+
+                                     <div class="form-floating  mb-3">
+                                        <select class="form-select" id="club" aria-label="Floating label select example">
+                                            <option selected value="Unsupported">غير مسند</option>
+                                            <option value="scientific"> النادي العلمي </option>
+                                            <option value="sports"> النادي الرياضي</option>
+                                            <option value="cultural">النادي الثقافي </option>
+                                        </select>
+                                        <label for="club" class="w-100">تسند إلى نادي (اختياري)</label>
+                                    </div><!--select2-->
+
+
+                                </form><!--form-->
+                            </div>
+                            <div class="modal-footer flex-row-reverse">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+                                <button type="button" class="btn btn-navy" id="saveBtn">حفظ المشرف</button>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                    <!--end model-->
+
+                        <!-- Modal2 -->
+                        <div class="modal fade modal-lg" id="updateModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                            <div class="modal-header align-items-center justify-content-between border-0">
+                                <h1 class="modal-title fs-4 " id="exampleModalLabel"> تعديل  المشرف </h1>
+                                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="fNameUpdate" placeholder=" محمد احمد" name="fNameUpdate">
+                                        <label for="fNameUpdate" class="w-100">الاسم الكامل</label>
+                                    </div><!--input fName-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="email" class="form-control" id="emailUpdate" placeholder="email@example.com " name="emailUpdate">
+                                        <label for="emailUpdate" class="w-100">البريد الإلكتروني </label>
+                                    </div><!--input email-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="updateUserNameInput" placeholder="mohamed" name="updateUserName">
+                                        <label for="updateUserNameInput" class="w-100"> اسم المستخدم</label>
+                                    </div><!-- userName-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="password" class="form-control" id="updatePasswordInput" placeholder="123456" name="updatePassword">
+                                        <label for="updatePasswordInput" class="w-100"> كلمة المرور </label>
+                                        <i id="reShowPass" class="fas fa-eye "></i>
+                                    </div><!-- password-->
+       
+                                    <div class="form-floating mb-3 ">
+                                        <input type="tel" class="form-control" id="phoneUpdate" placeholder="مثال 22/2/2025 " name="phone">
+                                        <label for="phoneUpdate" class="w-100"> رقم الهاتف </label>
+                                    </div><!--input phoneUpdate-->
+                                    
+                                    <div class="form-floating mb-3 ">
+                                       <input type="text" class="form-control" id="updatedepartement" placeholder=" image " name="updatedepartement">
+                                       <label for="updatedepartement" class="w-100">القسم الأكاديمي</label>
+                                   </div><!--input departement-->
+
+                                     <div class="form-floating  mb-3">
+                                        <select class="form-select" id="clubsupdate" aria-label="Floating label select example">
+                                            <option selected value="Unsupported">غير مسند</option>
+                                            <option value="scientific"> النادي العلمي </option>
+                                            <option value="sports"> النادي الرياضي</option>
+                                            <option value="cultural">النادي الثقافي </option>
+                                        </select>
+                                        <label for="clubsupdate" class="w-100">تسند إلى نادي (اختياري)</label>
+                                    </div><!--select2-->
+
+                                    
+
+                                </form><!--form-->
+                            </div>
+                            <div class="modal-footer flex-row-reverse">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+                                <button type="button" class="btn btn-navy" id="updateBtn"> تعديل</button>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                    <!--end model2-->
+
+                </div><!--content-header-->
+                <table class="w-100 mt-5 ">
+                    <thead >
+                        <tr class="bg-light ">
+                            <th>#</th>
+                            <th>الاسم الكامل</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>الهاتف</th>
+                            <th>القسم</th>
+                            <th>النادي المسند</th>
+                            <th>الحالة</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tBody">
+                        
+                    </tbody>
+                </table><!--table-->
+            </div>
+        </section><!--content-->
+    </main><!--main-->
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/supervisor.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/enrollmentDetails.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title>
+</head>
+<body>
+     <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+    <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100">
+    <section id="enrollment" class=" m-4 py-5 px-4" >
+            <h4>طلبات الالتحاق</h4>
+        <table class="w-100 mt-5 ">
+            <thead >
+                <tr class="bg-light ">
+                    <th>رقم الطلب</th>
+                    <th>رقم الطالب</th>
+                    <th>اسم الطالب </th>
+                    <th>تاريخ الطلب</th>
+                    <th>المشرف المعالج</th>
+                    <th>تاريخ المعالجة</th>
+                    <th> سبب الرفض</th>
+                    <th>الحالة</th>
+
+                </tr>
+            </thead>
+        <tbody id="tBody">
+            <tr>
+                <th>1</th>
+                <td>1001554</td>
+                <td>احمد محمد</td>
+                <td>22-09-2025</td>
+                <td>د. محمد علي </td>
+                <td>25-9-2025</td>
+                <td>-</td>
+                <td ><span class="badge bg-success p-2">مقبول</span></td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <td>1001554</td>
+                <td>احمد محمد</td>
+                <td>22-09-2025</td>
+                <td>د. محمد علي </td>
+                <td>25-9-2025</td>
+                <td>غير محقق الشروط</td>
+                <td ><span class="badge bg-danger p-2">مرفوض</span></td>
+            </tr>
+             <tr>
+                <th>3</th>
+                <td>1001554</td>
+                <td>احمد محمد</td>
+                <td>22-09-2025</td>
+                <td>د. محمد علي </td>
+                <td>25-9-2025</td>
+                <td>-</td>
+                <td ><span class="badge bg-success p-2">مقبول</span></td>
+            </tr>
+             <tr>
+                <th>4</th>
+                <td>1001554</td>
+                <td>احمد محمد</td>
+                <td>22-09-2025</td>
+                <td>د. محمد علي </td>
+                <td>25-9-2025</td>
+                <td>غير محقق الشروط</td>
+                <td ><span class="badge bg-danger p-2">مرفوض</span></td>
+            </tr>
+        </tbody>
+    </table><!--table-->
+
+    </section>
+
+    <section id="students" class=" m-4 py-5 px-4" >
+            <h4>الطلاب المسجلين</h4>
+        <table class="w-100 mt-5 ">
+            <thead >
+                <tr class="bg-light ">
+                    <th>رقم الطالب</th>
+                    <th>اسم الطالب </th>
+                    <th>البريد الإلكتروني</th>
+                    <th>الجوال</th>
+                    <th>لتخصص</th>
+                    <th>المعدل</th>
+                    <th>حالة الحساب</th>
+                    <th>الإجراءات</th>
+                </tr>
+            </thead>
+        <tbody id="tBody">
+            <tr>
+                <th>1001554</th>
+                <td>احمد محمد</td>
+                <td>ahmed.mohamed@student.edu</td>
+                <td>+20 101 234 5678 </td>
+                <td>علوم الحاسب</td>
+                <td>3.85</td>
+                <td ><span class="badge bg-success p-2">نشط</span></td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationStudent"> معلومات الطالب</button></td>
+            </tr>
+            <tr>
+                <th>1001554</th>
+                <td>احمد محمد</td>
+                <td>ahmed.mohamed@student.edu</td>
+                <td>+20 101 234 5678 </td>
+                <td>علوم الحاسب</td>
+                <td>3.85</td>
+                <td ><span class="badge bg-danger p-2">غير نشط</span></td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationStudent"> معلومات الطالب</button></td>
+            </tr>
+            <tr>
+                <th>1001554</th>
+                <td>احمد محمد</td>
+                <td>ahmed.mohamed@student.edu</td>
+                <td>+20 101 234 5678 </td>
+                <td>علوم الحاسب</td>
+                <td>3.85</td>
+                <td ><span class="badge bg-success p-2">نشط</span></td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationStudent"> معلومات الطالب</button></td>
+            </tr>
+            <tr>
+                <th>1001554</th>
+                <td>احمد محمد</td>
+                <td>ahmed.mohamed@student.edu</td>
+                <td>+20 101 234 5678 </td>
+                <td>علوم الحاسب</td>
+                <td>3.85</td>
+                <td ><span class="badge bg-danger p-2">غير نشط</span></td>
+                <td ><button class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#informationStudent"> معلومات الطالب</button></td>
+            </tr>
+        </tbody>
+    </table><!--table-->
+
+    <!-- Modal -->
+        <div class="modal fade modal-lg" id="informationStudent" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header align-items-center justify-content-between border-0">
+                <h1 class="modal-title fs-4 " id="exampleModalLabel">تفاصيل الطالب </h1>
+                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="studentInfo">
+                    <h4 class="fw-bold mb-3">المعلومات الشخصية <i class="fa-solid fa-pen-to-square"></i></h4>
+                    <p><span class="fw-bolder">رقم الطالب: </span> 100125</p>
+                    <p><span class="fw-bolder">الاسم الأول: </span> أحمد</p>
+                    <p><span class="fw-bolder">اسم العائلة:  </span> محمد </p>
+                    <p><span class="fw-bolder">اسم المستخدم: </span>  ahmed_mohamed </p>
+                    <p><span class="fw-bolder">البريد الإلكتروني:</span>  ahmed.mohamed@student.edu </p>
+                    <p><span class="fw-bolder">رقم الجوال:</span> +20 101 234 5678</p>
+                </div><!--studentInfo1-->
+
+                <div class="studentInfo">
+                    <h4 class="fw-bold mb-3"> المعلومات الأكاديمية <i class="fa-solid fa-book"></i></h4>
+                    <p><span class="fw-bolder">التخصص: </span> علوم الحاسب</p>
+                    <p><span class="fw-bolder">المعدل التراكمي: </span> 3.52</p>
+                    <p><span class="fw-bolder">حالة الحساب:</span> <span class="badge bg-success p-2 text-white">نشط</span> </p>
+                </div><!--studentInfo2-->
+
+                <div class="studentInfo">
+                    <h4 class="fw-bold mb-3"> الدورات التدريبية <i class="fa-solid fa-link"></i></h4>
+                    <p>Python Programming - Coursera (2023)</p>
+                    <p>Web Development Bootcamp - Udemy (2023)</p>
+                    <p>Machine Learning Basics - edX (2024)</p>
+                </div><!--studentInfo3-->
+
+                <div class="studentInfo">
+                    <h4 class="fw-bold mb-3">الخبرات العملية <i class="fa-solid fa-suitcase"></i></h4>
+                    <p>مشارك في هاكاثون الجامعة </p>
+                    <p>متدرب في شركة تقنية</p>
+                    <p>مطور تطبيقات مستقل</p>
+                </div><!--studentInfo4-->
+
+                 <div class="studentInfo">
+                    <h4 class="fw-bold mb-3">  الاهتمامات <i class="fa-solid fa-heart"></i></h4>
+                    <p>البرمجة، الذكاء الاصطناعي، تطوير التطبيقات، التصميم، الرياضة، القراءة، التطوع</p>
+                </div><!--studentInfo5-->
+
+            </div>
+            <div class="modal-footer flex-row-reverse">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+            </div>
+            </div>
+        </div>
+        </div>
+        <!--end Modal-->
+    </section>
+
+    
+
+    </main>
+
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/enrollmentReports.js"></script>
+</body>
+</html>

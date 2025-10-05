@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/enrollmentReports.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title>
+</head>
+<body>
+ <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+        
+    <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+
+    
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100 ">
+        <section id="header" class="py-5 m-4 px-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="content ">
+                        <h1>تقارير الأنشطة والفعاليات <i class="fa-solid fa-clipboard-check"></i></h1>
+                        </div><!--content-->
+                    </div>
+                </div>
+            </div>
+        </section><!--header-->
+        <section id="enroll" class="mx-3">
+            <div class="container">
+                <div class="row">
+            <div class="col-lg-3 col-md-6">
+             <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5>أنشطة منجزة</h5>
+                <span class="">156</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-square-check"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5>قيد التنفيذ</h5>
+                <span class="">38</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-bolt-lightning"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5>مخطط لها</h5>
+                <span class="">22</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-calendar-days"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5>إجمالي المشاركين</h5>
+                <span class="">3552</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-users"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+                </div>
+            </div>
+        </section><!--enroll-->
+        <section id="content" class=" m-4 py-5 px-4" >
+            <h4> سجل الأنشطة </h4>
+        <table class="w-100 mt-5 ">
+            <thead >
+                <tr class="bg-light ">
+                    <th>#</th>
+                    <th>اسم النشاط</th>
+                    <th>النادي</th>
+                    <th>التاريخ</th>
+                    <th> عدد المشاركين</th>
+                    <th>الحالة</th>
+                    <th>التفاصيل</th>
+                </tr>
+            </thead>
+        <tbody id="tBody">
+            <tr>
+                <th>1</th>
+                <td>بطولة كرة القدم</td>
+                <td>النادي الرياضي</td>
+                <td>2025-9-25</td>
+                <td>87</td>
+                <td><span class=" badge bg-warning">جاري التنفيذ</span></td>
+                <td><button class="btn btn-navy"><a href="activities.html">عرض التفاصيل</a></button></td>       
+            </tr>
+            <tr>
+                <th>2</th>
+                <td>معرض العلوم السنوي </td>
+                <td>النادي العلمي</td>
+                <td>2025-10-01	</td>
+                <td>0</td>
+                <td><span class=" badge bg-danger">مخطط</span></td>
+                <td><button class="btn btn-navy"><a href="activities.html">عرض التفاصيل</a></button></td> 
+            </tr>
+            <tr>
+                <th>3</th>
+                <td>حملة تطوعية</td>
+                <td> نادي التطوع</td>
+                <td>2025-9-25</td>
+                <td>93</td>
+                <td><span class=" badge bg-success">مكتمل </span></td>
+                <td><button class="btn btn-navy"><a href="activities.html">عرض التفاصيل</a></button></td> 
+            </tr>
+            <tr>
+                <th>4</th>
+                <td>مسابقة الرسم</td>
+                <td>نادي الفنون</td>
+                <td>2025-9-30</td>
+                <td>54</td>
+                <td><span class=" badge bg-success">مكتمل </span></td>
+                <td><button class="btn btn-navy"><a href="activities.html">عرض التفاصيل</a></button></td> 
+            </tr>
+        </tbody>
+    </table><!--table-->
+
+        </section>
+
+    </main>
+        <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/enrollmentReports.js"></script>
+</body>
+</html>

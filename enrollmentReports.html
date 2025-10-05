@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/enrollmentReports.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title>
+</head>
+<body>
+ <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+        
+    <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+
+    
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100 ">
+        <section id="header" class="py-5 m-4 px-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="content ">
+                        <h1>تقارير الالتحاق بالأندية <i class="fas fa-note-sticky"></i></h1>
+                        </div><!--content-->
+                    </div>
+                </div>
+            </div>
+        </section><!--header-->
+        <section id="enroll" class="mx-3">
+            <div class="container">
+                <div class="row">
+            <div class="col-lg-3 col-md-6">
+             <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5>إجمالي الملتحقين</h5>
+                <span class="">1847</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-users"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5> التحقوا هذا الشهر</h5>
+                <span class="">234</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-chart-pie"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5> متوسط الأعضاء</h5>
+                <span class="">77</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-chart-simple"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+
+           <div class="col-lg-3 col-md-6">
+            <div class="inner d-flex align-items-center justify-content-around p-4">
+              <div class="innerContent">
+                <h5> معدل النمو الشهري</h5>
+                <span class="">+14%</span>
+              </div><!--innerContent-->
+              <i class="fa-solid fa-chart-pie"></i>
+              
+            </div><!--inner-->
+          </div><!--card1-->
+                </div>
+            </div>
+        </section><!--enroll-->
+        <section id="content" class=" m-4 py-5 px-4" >
+            <h4>تقرير الالتحاق </h4>
+        <table class="w-100 mt-5 ">
+            <thead >
+                <tr class="bg-light ">
+                    <th>اسم النادي</th>
+                    <th> إجمالي الأعضاء</th>
+                    <th>التحقوا هذا الشهر </th>
+                    <th>التحقوا هذا الأسبوع</th>
+                    <th>معدل النمو</th>
+                    <th>نسبة الامتلاء </th>
+                    <th>	التفاصيل</th>
+
+                </tr>
+            </thead>
+        <tbody id="tBody">
+            <tr>
+                <th>نادي التكنولوجيا</th>
+                <td>245</td>
+                <td>32</td>
+                <td>8</td>
+                <td class="text-success fw-bold"><i class="fas fa-arrow-up"></i> 15%</td>
+                <td>72%</td>
+                <td><button class="btn btn-navy"><a href="enrollmentDetails.html">عرض التفاصيل</a></button></td>
+            </tr>
+            <tr>
+                <th>النادي الرياضي </th>
+                <td>334</td>
+                <td>45</td>
+                <td>12</td>
+                <td class="text-success fw-bold"><i class="fas fa-arrow-up"></i> 18%</td>
+                <td>78.5%</td>
+                <td><button class="btn btn-navy"><a href="enrollmentDetails.html">عرض التفاصيل</a></button></td>
+
+            </tr>
+            <tr>
+                <th> النادي العلمي</th>
+                <td>187</td>
+                <td>15</td>
+                <td>3</td>
+                <td class="text-danger fw-bold"><i class="fas fa-arrow-down"></i> 3%</td>
+                <td>62%</td>
+                <td><button class="btn btn-navy"><a href="enrollmentDetails.html">عرض التفاصيل</a></button></td>
+            </tr>
+            <tr>
+                <th>نادي التطوع </th>
+                <td>212</td>
+                <td>39</td>
+                <td>15</td>
+                <td class="text-success fw-bold"><i class="fas fa-arrow-up"></i> 17%</td>
+                <td>69%</td>
+                <td><button class="btn btn-navy"><a href="enrollmentDetails.html">عرض التفاصيل</a></button></td>
+            </tr>
+        </tbody>
+    </table><!--table-->
+
+        </section>
+
+    </main>
+        <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/enrollmentReports.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/clubs.css">
+
+   <title>لوحة تحكم ادارة الاندية الطلابية</title></head>
+<body>
+ <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+        
+    <aside class="vh-100 py-5">
+      <div class="admin d-flex flex-column align-items-center justify-content-center">
+        <i class="fas fa-user mb-2"></i>
+        <h4>مسؤول النظام</h4>
+        <p>Admin</p>
+      </div><!--admin-->
+        <hr class="mb-5">
+      <ul class="">
+        <li><a href="index.html">
+          <i class="fa-solid fa-hashtag"></i>
+          <span class="me-2">لوحة التحكم</span>
+        </a></li>
+        <li><a href="clubs.html">
+          <i class="fa-solid fa-cubes"></i>
+          <span class="me-2"> إدارة الأندية الطلابية</span>
+        </a></li>
+
+        <li><a href="supervisor.html">
+        <i class="fa-solid fa-users-gear"></i>
+          <span class="me-2">إدارة المشرفين </span>
+        </a></li>
+   
+        <li><a href="enrollmentReports.html">
+        <i class="fa-solid fa-note-sticky"></i>
+          <span class="me-2"> تقارير الالتحاق</span>
+        </a></li>
+        <li><a href="activityReports.html">
+         <i class="fa-solid fa-clipboard-check"></i>
+          <span class="me-2"> تقارير الأنشطة</span>
+        </a></li>
+
+    
+      </ul>
+    
+    </aside><!--menu-->
+    <main class="vh-100">
+
+        <section id="header" class="py-5 m-4 px-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="content ">
+                        <h1>إدارة الأندية الطلابية 🏛️</h1>
+                        </div><!--content-->
+                    </div>
+                </div>
+            </div>
+        </section><!--header-->
+        <section id="content" class=" m-4 py-5 px-4">
+            <div class="container">
+                <div class="content-header d-flex align-items-center justify-content-between">
+                    <h4>قائمة الأندية المسجلة</h4>
+
+                    <!--model-->
+                    <!-- Button trigger modal -->
+                        <button type="button" class="btn btn-navy" data-bs-toggle="modal" data-bs-target="#createModel">
+                        إضافة نادي جديد <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <!-- Modal -->
+                        <div class="modal fade modal-lg" id="createModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                            <div class="modal-header align-items-center justify-content-between border-0">
+                                <h1 class="modal-title fs-4 " id="exampleModalLabel"> إضافة نادي طلابي جديد</h1>
+                                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="clubName" placeholder="نادي البرمجة" name="clubName">
+                                        <label for="clubName" class="w-100">اسم النادي</label>
+                                    </div><!--input clubName-->
+
+                                    <div class="form-floating mb-3">
+                                        <textarea class="form-control" placeholder="ادخل وصف تفصيلي للنادي " name="clubDesc" id="clubDesc"></textarea>
+                                         <label for="clubDesc" class="w-100">وصف النادي</label>
+                                    </div><!--clubDesc-->
+
+                                    <div class="form-floating  mb-3">
+                                        <select class="form-select" id="clubAdmin" aria-label="Floating label select example">
+                                            <option selected>اختر المشرف</option>
+                                            <option value="1">د. أحمد محمد</option>
+                                            <option value="2">أ. فيصل </option>
+                                            <option value="3">د. فاطمة علي</option>
+                                        </select>
+                                        <label for="clubAdmin" class="w-100">المشرف المسؤول  </label>
+                                    </div><!--select-->
+
+                                     <div class="form-floating  mb-3">
+                                        <select class="form-select" id="clubStatus" aria-label="Floating label select example">
+                                            <option selected value="active">نشط</option>
+                                            <option value="Inactive">غير نشط</option>
+                                        </select>
+                                        <label for="clubStatus" class="w-100"> حالة النادي</label>
+                                    </div><!--select2-->
+
+                                    <div class="form-floating mb-3 ">
+                                        <input type="file" class="form-control" id="imageInput" placeholder=" image " name="imageInput">
+                                        <label for="imageInput" class="w-100"> تحميل الشعار </label>
+                                    </div><!--input imageInput-->
+
+                                </form><!--form-->
+                            </div>
+                            <div class="modal-footer flex-row-reverse">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+                                <button type="button" class="btn btn-navy" id="saveBtn">حفظ النادي</button>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                    <!--end model-->
+
+                        <!-- Modal2 -->
+                        <div class="modal fade modal-lg" id="updateModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                            <div class="modal-header align-items-center justify-content-between border-0">
+                                <h1 class="modal-title fs-4 " id="exampleModalLabel"> تعديل النادي الطلابي </h1>
+                                <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <div class="form-floating mb-3 ">
+                                        <input type="text" class="form-control" id="clubNameUpdate" placeholder="نادي البرمجة" name="clubNameUpdate">
+                                        <label for="clubNameUpdate" class="w-100">اسم النادي</label>
+                                    </div><!--input clubName-->
+
+                                    <div class="form-floating mb-3">
+                                        <textarea class="form-control" placeholder="ادخل وصف تفصيلي للنادي " name="clubDescUpdate" id="clubDescUpdate"></textarea>
+                                         <label for="clubDescUpdate" class="w-100">وصف النادي</label>
+                                    </div><!--clubDesc-->
+
+                                    <div class="form-floating  mb-3">
+                                        <select class="form-select" id="clubAdminUpdate" aria-label="Floating label select example">
+                                            <option selected>اختر المشرف</option>
+                                            <option value="1">د. أحمد محمد</option>
+                                            <option value="2">أ. فيصل </option>
+                                            <option value="3">د. فاطمة علي</option>
+                                        </select>
+                                        <label for="clubAdminUpdate" class="w-100">المشرف المسؤول  </label>
+                                    </div><!--select-->
+                                    
+                                     <div class="form-floating  mb-3">
+                                        <select class="form-select" id="clubStatusUpdate" aria-label="Floating label select example">
+                                            <option selected value="active">نشط</option>
+                                            <option value="Inactive">غير نشط</option>
+                                        </select>
+                                        <label for="clubStatusUpdate" class="w-100"> حالة النادي</label>
+                                    </div><!--select2-->
+                                     <div class="form-floating mb-3 ">
+                                        <input type="file" class="form-control" id="updateImageInput" placeholder=" image " name="updateImageInput">
+                                        <label for="updateImageInput" class="w-100"> تحميل الشعار </label>
+                                    </div><!--input imageInput-->
+
+                                    
+
+                                </form><!--form-->
+                            </div>
+                            <div class="modal-footer flex-row-reverse">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+                                <button type="button" class="btn btn-navy" id="updateBtn"> تعديل</button>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                    <!--end model2-->
+
+                </div><!--content-header-->
+                <table class="w-100 mt-5 ">
+                    <thead >
+                        <tr class="bg-light ">
+                            <th>#</th>
+                            <th>اسم النادي</th>
+                            <th>المشرف</th>
+                            <th>عدد الأعضاء</th>
+                            <th>الحالة</th>
+                            <th>الشعار</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tBody">
+                    <tr>
+                        <th>1</th>
+                        <td>النادي الرياضي</td>
+                        <td>أ. أحمد محمد</td>
+                        <td>22</td>
+                        <td><span class="badge bg-success">نشط</span></td>
+                        <td><img src="images/sports.jpg" width="80px" height="80px" class=' rounded-circle' alt=''></td>
+                        <td>
+                            <button class="btn btn-warning ms-2" onclick='updateClub(this)' data-bs-toggle="modal" data-bs-target="#updateModel">تعديل</button>
+                            <button class="btn btn-danger"  onclick='deleteClub(this)' >حذف</button>
+                         </td>
+                     </tr>
+
+                     <tr>
+                        <th>1</th>
+                        <td>النادي العلمي</td>
+                        <td>أ. محمد علي</td>
+                        <td>14</td>
+                        <td><span class="badge bg-danger">غير نشط</span></td>
+                        <td><img src="images/sc.jpg" width="80px" height="80px" class=' rounded-circle' alt=''></td>
+                        <td>
+                            <button class="btn btn-warning ms-2" onclick='updateClub(this)' data-bs-toggle="modal" data-bs-target="#updateModel">تعديل</button>
+                            <button class="btn btn-danger"  onclick='deleteClub(this)' >حذف</button>
+                         </td>
+                     </tr>
+                    </tbody>
+                </table><!--table-->
+            </div>
+        </section><!--content-->
+    </main><!--main-->
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/clubs.js"></script>
+</body>
+</html>
